@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+data/
+guidelines/
+qa_prompt.txt
+teaching_examples.json
+offline-results-*.jsonl
